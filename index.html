@@ -115,6 +115,91 @@
             font-size: 1.4rem;
             padding: 20px 45px;
         }
+
+        .pricing-table {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 3rem;
+        }
+        .pricing-plan {
+            flex-basis: 30%;
+            min-width: 280px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: #fff;
+        }
+        .pricing-plan:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .pricing-plan h3 {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+        }
+        .pricing-plan .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #4CAF50;
+            margin-bottom: 1rem;
+        }
+        .pricing-plan .price span {
+            font-size: 1rem;
+            font-weight: normal;
+            color: #777;
+        }
+        .pricing-plan ul {
+            list-style: none;
+            padding: 0;
+            margin: 2rem 0;
+            color: #555;
+        }
+        .pricing-plan ul li {
+            margin-bottom: 1rem;
+        }
+        .plan-button {
+            display: inline-block;
+            background-color: #333;
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: background-color 0.3s;
+            font-weight: bold;
+        }
+        .plan-button:hover {
+            background-color: #555;
+        }
+        /* おすすめプラン */
+        .pricing-plan.recommended {
+            border-color: #4CAF50;
+            border-width: 2px;
+            position: relative;
+            transform: scale(1.05);
+        }
+        .pricing-plan.recommended::before {
+            content: 'おすすめ';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #4CAF50;
+            color: #fff;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        .pricing-plan.recommended .plan-button {
+            background-color: #4CAF50;
+        }
+        .pricing-plan.recommended .plan-button:hover {
+            background-color: #43A047;
+        }
     </style>
 </head>
 <body>
@@ -158,6 +243,45 @@
                 </div>
                 <div class="feature-item">
                     <p>AI分野のネットワークを広げたい<strong>すべての方</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>料金プラン</h2>
+            <div class="pricing-table">
+                <div class="pricing-plan">
+                    <h3>フリープラン</h3>
+                    <div class="price">¥0<span>/月</span></div>
+                    <ul>
+                        <li>コミュニティへの参加</li>
+                        <li>イベント情報の閲覧</li>
+                        <li>&nbsp;</li>
+                        <li>&nbsp;</li>
+                    </ul>
+                    <a href="#" class="plan-button">コミュニティに参加</a>
+                </div>
+                <div class="pricing-plan recommended">
+                    <h3>スタンダードプラン</h3>
+                    <div class="price">¥980<span>/月</span></div>
+                    <ul>
+                        <li>【フリープランの全内容】</li>
+                        <li>週次のオンライン勉強会</li>
+                        <li>過去の勉強会アーカイブ</li>
+                        <li>&nbsp;</li>
+                    </ul>
+                    <a href="#" class="plan-button">プランに申し込む</a>
+                </div>
+                <div class="pricing-plan">
+                    <h3>プレミアムプラン</h3>
+                    <div class="price">¥2,980<span>/月</span></div>
+                    <ul>
+                        <li>【スタンダードプランの全内容】</li>
+                        <li>月次のハッカソン</li>
+                        <li>プロによるコードレビュー</li>
+                        <li>特別イベントへの招待</li>
+                    </ul>
+                    <a href="#" class="plan-button">プランに申し込む</a>
                 </div>
             </div>
         </section>
